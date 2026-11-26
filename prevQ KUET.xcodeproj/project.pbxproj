@@ -8,12 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		22414E9830B7ED1D00CA0B9E /* prevQ_KUETApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414E9730B7ED1D00CA0B9E /* prevQ_KUETApp.swift */; };
-		22414E9A30B7ED1D00CA0B9E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414E9930B7ED1D00CA0B9E /* ContentView.swift */; };
 		22414E9C30B7ED1E00CA0B9E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22414E9B30B7ED1E00CA0B9E /* Assets.xcassets */; };
 		22414E9F30B7ED1E00CA0B9E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22414E9E30B7ED1E00CA0B9E /* Preview Assets.xcassets */; };
 		22414EA930B7ED1E00CA0B9E /* prevQ_KUETTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EA830B7ED1E00CA0B9E /* prevQ_KUETTests.swift */; };
 		22414EB330B7ED1E00CA0B9E /* prevQ_KUETUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EB230B7ED1E00CA0B9E /* prevQ_KUETUITests.swift */; };
 		22414EB530B7ED1E00CA0B9E /* prevQ_KUETUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EB430B7ED1E00CA0B9E /* prevQ_KUETUITestsLaunchTests.swift */; };
+		22414EC230B7EE5900CA0B9E /* prevQ_KUET.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EC130B7EE5900CA0B9E /* prevQ_KUET.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,7 +36,6 @@
 /* Begin PBXFileReference section */
 		22414E9430B7ED1D00CA0B9E /* prevQ KUET.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "prevQ KUET.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22414E9730B7ED1D00CA0B9E /* prevQ_KUETApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUETApp.swift; sourceTree = "<group>"; };
-		22414E9930B7ED1D00CA0B9E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		22414E9B30B7ED1E00CA0B9E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		22414E9E30B7ED1E00CA0B9E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		22414EA430B7ED1E00CA0B9E /* prevQ KUETTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "prevQ KUETTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -44,6 +43,7 @@
 		22414EAE30B7ED1E00CA0B9E /* prevQ KUETUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "prevQ KUETUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22414EB230B7ED1E00CA0B9E /* prevQ_KUETUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUETUITests.swift; sourceTree = "<group>"; };
 		22414EB430B7ED1E00CA0B9E /* prevQ_KUETUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUETUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		22414EC130B7EE5900CA0B9E /* prevQ_KUET.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUET.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,9 +95,9 @@
 			isa = PBXGroup;
 			children = (
 				22414E9730B7ED1D00CA0B9E /* prevQ_KUETApp.swift */,
-				22414E9930B7ED1D00CA0B9E /* ContentView.swift */,
 				22414E9B30B7ED1E00CA0B9E /* Assets.xcassets */,
 				22414E9D30B7ED1E00CA0B9E /* Preview Content */,
+				22414EC130B7EE5900CA0B9E /* prevQ_KUET.swift */,
 			);
 			path = "prevQ KUET";
 			sourceTree = "<group>";
@@ -257,8 +257,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				22414E9A30B7ED1D00CA0B9E /* ContentView.swift in Sources */,
 				22414E9830B7ED1D00CA0B9E /* prevQ_KUETApp.swift in Sources */,
+				22414EC230B7EE5900CA0B9E /* prevQ_KUET.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
