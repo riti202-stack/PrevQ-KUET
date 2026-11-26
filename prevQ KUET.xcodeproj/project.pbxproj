@@ -7,13 +7,35 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2234396A30B8430F001C4242 /* QuestionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234396930B8430F001C4242 /* QuestionListView.swift */; };
+		2234396C30B8433C001C4242 /* QuestionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234396B30B8433C001C4242 /* QuestionRowView.swift */; };
+		2234396E30B84374001C4242 /* QuestionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234396D30B84374001C4242 /* QuestionDetailView.swift */; };
+		2234397030B843A0001C4242 /* UploadQuestionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234396F30B843A0001C4242 /* UploadQuestionView.swift */; };
+		2234397230B843C8001C4242 /* ZoomableImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234397130B843C8001C4242 /* ZoomableImageView.swift */; };
+		2234397530B84412001C4242 /* BookmarksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234397430B84412001C4242 /* BookmarksView.swift */; };
+		2234397830B84451001C4242 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234397730B84451001C4242 /* ProfileView.swift */; };
+		2234397B30B844A4001C4242 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2234397A30B844A4001C4242 /* Components.swift */; };
+		2234397D30B844F5001C4242 /* courses.json in Resources */ = {isa = PBXBuildFile; fileRef = 2234397C30B844F5001C4242 /* courses.json */; };
 		22414E9830B7ED1D00CA0B9E /* prevQ_KUETApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414E9730B7ED1D00CA0B9E /* prevQ_KUETApp.swift */; };
 		22414E9C30B7ED1E00CA0B9E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22414E9B30B7ED1E00CA0B9E /* Assets.xcassets */; };
 		22414E9F30B7ED1E00CA0B9E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22414E9E30B7ED1E00CA0B9E /* Preview Assets.xcassets */; };
 		22414EA930B7ED1E00CA0B9E /* prevQ_KUETTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EA830B7ED1E00CA0B9E /* prevQ_KUETTests.swift */; };
 		22414EB330B7ED1E00CA0B9E /* prevQ_KUETUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EB230B7ED1E00CA0B9E /* prevQ_KUETUITests.swift */; };
 		22414EB530B7ED1E00CA0B9E /* prevQ_KUETUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EB430B7ED1E00CA0B9E /* prevQ_KUETUITestsLaunchTests.swift */; };
-		22414EC230B7EE5900CA0B9E /* prevQ_KUET.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EC130B7EE5900CA0B9E /* prevQ_KUET.swift */; };
+		22414EC930B7F63B00CA0B9E /* Question.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EC830B7F63B00CA0B9E /* Question.swift */; };
+		22414ECB30B7F66400CA0B9E /* Department.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ECA30B7F66400CA0B9E /* Department.swift */; };
+		22414ECD30B7F68800CA0B9E /* CourseLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ECC30B7F68800CA0B9E /* CourseLoader.swift */; };
+		22414ECF30B7F6B100CA0B9E /* ImageCompressor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ECE30B7F6B100CA0B9E /* ImageCompressor.swift */; };
+		22414ED130B7F6DA00CA0B9E /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ED030B7F6DA00CA0B9E /* AuthViewModel.swift */; };
+		22414ED330B7F70800CA0B9E /* QuestionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ED230B7F70800CA0B9E /* QuestionViewModel.swift */; };
+		22414ED530B7F73100CA0B9E /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ED430B7F73100CA0B9E /* RootView.swift */; };
+		22414ED730B7F75300CA0B9E /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ED630B7F75300CA0B9E /* MainTabView.swift */; };
+		22414EDA30B7F79200CA0B9E /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414ED930B7F79200CA0B9E /* LoginView.swift */; };
+		22414EDC30B7F7BD00CA0B9E /* SignupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22414EDB30B7F7BD00CA0B9E /* SignupView.swift */; };
+		22414EE630B7FC6000CA0B9E /* GoogleService-info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 22414EE530B7FC6000CA0B9E /* GoogleService-info.plist */; };
+		22414EE930B7FDEA00CA0B9E /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 22414EE830B7FDEA00CA0B9E /* FirebaseAuth */; };
+		22414EEB30B7FDEA00CA0B9E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 22414EEA30B7FDEA00CA0B9E /* FirebaseFirestore */; };
+		22414EEE30B7FF6A00CA0B9E /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 22414EED30B7FF6A00CA0B9E /* FirebaseFirestoreSwift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,6 +56,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		2234396930B8430F001C4242 /* QuestionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionListView.swift; sourceTree = "<group>"; };
+		2234396B30B8433C001C4242 /* QuestionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionRowView.swift; sourceTree = "<group>"; };
+		2234396D30B84374001C4242 /* QuestionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionDetailView.swift; sourceTree = "<group>"; };
+		2234396F30B843A0001C4242 /* UploadQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadQuestionView.swift; sourceTree = "<group>"; };
+		2234397130B843C8001C4242 /* ZoomableImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoomableImageView.swift; sourceTree = "<group>"; };
+		2234397430B84412001C4242 /* BookmarksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarksView.swift; sourceTree = "<group>"; };
+		2234397730B84451001C4242 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		2234397A30B844A4001C4242 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		2234397C30B844F5001C4242 /* courses.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = courses.json; sourceTree = "<group>"; };
 		22414E9430B7ED1D00CA0B9E /* prevQ KUET.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "prevQ KUET.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22414E9730B7ED1D00CA0B9E /* prevQ_KUETApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUETApp.swift; sourceTree = "<group>"; };
 		22414E9B30B7ED1E00CA0B9E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -43,7 +74,17 @@
 		22414EAE30B7ED1E00CA0B9E /* prevQ KUETUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "prevQ KUETUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		22414EB230B7ED1E00CA0B9E /* prevQ_KUETUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUETUITests.swift; sourceTree = "<group>"; };
 		22414EB430B7ED1E00CA0B9E /* prevQ_KUETUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUETUITestsLaunchTests.swift; sourceTree = "<group>"; };
-		22414EC130B7EE5900CA0B9E /* prevQ_KUET.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prevQ_KUET.swift; sourceTree = "<group>"; };
+		22414EC830B7F63B00CA0B9E /* Question.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Question.swift; sourceTree = "<group>"; };
+		22414ECA30B7F66400CA0B9E /* Department.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Department.swift; sourceTree = "<group>"; };
+		22414ECC30B7F68800CA0B9E /* CourseLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseLoader.swift; sourceTree = "<group>"; };
+		22414ECE30B7F6B100CA0B9E /* ImageCompressor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCompressor.swift; sourceTree = "<group>"; };
+		22414ED030B7F6DA00CA0B9E /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		22414ED230B7F70800CA0B9E /* QuestionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionViewModel.swift; sourceTree = "<group>"; };
+		22414ED430B7F73100CA0B9E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		22414ED630B7F75300CA0B9E /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		22414ED930B7F79200CA0B9E /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		22414EDB30B7F7BD00CA0B9E /* SignupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignupView.swift; sourceTree = "<group>"; };
+		22414EE530B7FC6000CA0B9E /* GoogleService-info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +92,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				22414EE930B7FDEA00CA0B9E /* FirebaseAuth in Frameworks */,
+				22414EEB30B7FDEA00CA0B9E /* FirebaseFirestore in Frameworks */,
+				22414EEE30B7FF6A00CA0B9E /* FirebaseFirestoreSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -71,6 +115,42 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2234396830B842E3001C4242 /* Questions */ = {
+			isa = PBXGroup;
+			children = (
+				2234396930B8430F001C4242 /* QuestionListView.swift */,
+				2234396B30B8433C001C4242 /* QuestionRowView.swift */,
+				2234396D30B84374001C4242 /* QuestionDetailView.swift */,
+				2234396F30B843A0001C4242 /* UploadQuestionView.swift */,
+				2234397130B843C8001C4242 /* ZoomableImageView.swift */,
+			);
+			path = Questions;
+			sourceTree = "<group>";
+		};
+		2234397330B843DD001C4242 /* Bookmarks */ = {
+			isa = PBXGroup;
+			children = (
+				2234397430B84412001C4242 /* BookmarksView.swift */,
+			);
+			path = Bookmarks;
+			sourceTree = "<group>";
+		};
+		2234397630B84433001C4242 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				2234397730B84451001C4242 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		2234397930B84481001C4242 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2234397A30B844A4001C4242 /* Components.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
 		22414E8B30B7ED1D00CA0B9E = {
 			isa = PBXGroup;
 			children = (
@@ -78,6 +158,7 @@
 				22414EA730B7ED1E00CA0B9E /* prevQ KUETTests */,
 				22414EB130B7ED1E00CA0B9E /* prevQ KUETUITests */,
 				22414E9530B7ED1D00CA0B9E /* Products */,
+				22414EEC30B7FF6A00CA0B9E /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -94,10 +175,15 @@
 		22414E9630B7ED1D00CA0B9E /* prevQ KUET */ = {
 			isa = PBXGroup;
 			children = (
+				22414EE530B7FC6000CA0B9E /* GoogleService-info.plist */,
+				22414EC730B7F5EC00CA0B9E /* Resources */,
+				22414EC630B7F5E100CA0B9E /* Views */,
+				22414EC530B7F5D700CA0B9E /* Services */,
+				22414EC430B7F5AA00CA0B9E /* ViewModels */,
+				22414EC330B7F59B00CA0B9E /* Models */,
 				22414E9730B7ED1D00CA0B9E /* prevQ_KUETApp.swift */,
 				22414E9B30B7ED1E00CA0B9E /* Assets.xcassets */,
 				22414E9D30B7ED1E00CA0B9E /* Preview Content */,
-				22414EC130B7EE5900CA0B9E /* prevQ_KUET.swift */,
 			);
 			path = "prevQ KUET";
 			sourceTree = "<group>";
@@ -127,6 +213,71 @@
 			path = "prevQ KUETUITests";
 			sourceTree = "<group>";
 		};
+		22414EC330B7F59B00CA0B9E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				22414EC830B7F63B00CA0B9E /* Question.swift */,
+				22414ECA30B7F66400CA0B9E /* Department.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		22414EC430B7F5AA00CA0B9E /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				22414ED030B7F6DA00CA0B9E /* AuthViewModel.swift */,
+				22414ED230B7F70800CA0B9E /* QuestionViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		22414EC530B7F5D700CA0B9E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				22414ECC30B7F68800CA0B9E /* CourseLoader.swift */,
+				22414ECE30B7F6B100CA0B9E /* ImageCompressor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		22414EC630B7F5E100CA0B9E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2234397930B84481001C4242 /* Components */,
+				2234397630B84433001C4242 /* Profile */,
+				2234397330B843DD001C4242 /* Bookmarks */,
+				2234396830B842E3001C4242 /* Questions */,
+				22414ED830B7F76D00CA0B9E /* Auth */,
+				22414ED430B7F73100CA0B9E /* RootView.swift */,
+				22414ED630B7F75300CA0B9E /* MainTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		22414EC730B7F5EC00CA0B9E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2234397C30B844F5001C4242 /* courses.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		22414ED830B7F76D00CA0B9E /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				22414ED930B7F79200CA0B9E /* LoginView.swift */,
+				22414EDB30B7F7BD00CA0B9E /* SignupView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		22414EEC30B7FF6A00CA0B9E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -143,6 +294,11 @@
 			dependencies = (
 			);
 			name = "prevQ KUET";
+			packageProductDependencies = (
+				22414EE830B7FDEA00CA0B9E /* FirebaseAuth */,
+				22414EEA30B7FDEA00CA0B9E /* FirebaseFirestore */,
+				22414EED30B7FF6A00CA0B9E /* FirebaseFirestoreSwift */,
+			);
 			productName = "prevQ KUET";
 			productReference = 22414E9430B7ED1D00CA0B9E /* prevQ KUET.app */;
 			productType = "com.apple.product-type.application";
@@ -215,6 +371,9 @@
 				Base,
 			);
 			mainGroup = 22414E8B30B7ED1D00CA0B9E;
+			packageReferences = (
+				22414EE730B7FDEA00CA0B9E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 22414E9530B7ED1D00CA0B9E /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -231,6 +390,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2234397D30B844F5001C4242 /* courses.json in Resources */,
+				22414EE630B7FC6000CA0B9E /* GoogleService-info.plist in Resources */,
 				22414E9F30B7ED1E00CA0B9E /* Preview Assets.xcassets in Resources */,
 				22414E9C30B7ED1E00CA0B9E /* Assets.xcassets in Resources */,
 			);
@@ -257,8 +418,25 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2234397030B843A0001C4242 /* UploadQuestionView.swift in Sources */,
+				2234397B30B844A4001C4242 /* Components.swift in Sources */,
+				22414EDC30B7F7BD00CA0B9E /* SignupView.swift in Sources */,
+				22414ECF30B7F6B100CA0B9E /* ImageCompressor.swift in Sources */,
+				22414EC930B7F63B00CA0B9E /* Question.swift in Sources */,
+				22414ECD30B7F68800CA0B9E /* CourseLoader.swift in Sources */,
+				2234396A30B8430F001C4242 /* QuestionListView.swift in Sources */,
+				2234396C30B8433C001C4242 /* QuestionRowView.swift in Sources */,
+				22414ED130B7F6DA00CA0B9E /* AuthViewModel.swift in Sources */,
 				22414E9830B7ED1D00CA0B9E /* prevQ_KUETApp.swift in Sources */,
-				22414EC230B7EE5900CA0B9E /* prevQ_KUET.swift in Sources */,
+				2234397230B843C8001C4242 /* ZoomableImageView.swift in Sources */,
+				2234397830B84451001C4242 /* ProfileView.swift in Sources */,
+				22414ED530B7F73100CA0B9E /* RootView.swift in Sources */,
+				22414ED330B7F70800CA0B9E /* QuestionViewModel.swift in Sources */,
+				22414EDA30B7F79200CA0B9E /* LoginView.swift in Sources */,
+				2234396E30B84374001C4242 /* QuestionDetailView.swift in Sources */,
+				22414ECB30B7F66400CA0B9E /* Department.swift in Sources */,
+				2234397530B84412001C4242 /* BookmarksView.swift in Sources */,
+				22414ED730B7F75300CA0B9E /* MainTabView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -577,6 +755,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		22414EE730B7FDEA00CA0B9E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		22414EE830B7FDEA00CA0B9E /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 22414EE730B7FDEA00CA0B9E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		22414EEA30B7FDEA00CA0B9E /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 22414EE730B7FDEA00CA0B9E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		22414EED30B7FF6A00CA0B9E /* FirebaseFirestoreSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 22414EE730B7FDEA00CA0B9E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestoreSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 22414E8C30B7ED1D00CA0B9E /* Project object */;
 }

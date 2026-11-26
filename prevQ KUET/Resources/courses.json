@@ -1,0 +1,70 @@
+[
+  {
+    "code": "CSE",
+    "name": "Computer Science and Engineering",
+    "courses": [
+      { "code": "CSE 1101", "title": "Structured Programming", "credit": 3.0 },
+      { "code": "CSE 1201", "title": "Object Oriented Programming", "credit": 3.0 },
+      { "code": "CSE 1203", "title": "Discrete Mathematics", "credit": 3.0 },
+      { "code": "CSE 2101", "title": "Data Structures", "credit": 3.0 },
+      { "code": "CSE 2103", "title": "Digital Logic Design", "credit": 3.0 },
+      { "code": "CSE 2201", "title": "Algorithm Design and Analysis", "credit": 3.0 },
+      { "code": "CSE 2203", "title": "Computer Architecture", "credit": 3.0 },
+      { "code": "CSE 3101", "title": "Database Systems", "credit": 3.0 },
+      { "code": "CSE 3103", "title": "Operating Systems", "credit": 3.0 },
+      { "code": "CSE 3105", "title": "Theory of Computation", "credit": 3.0 },
+      { "code": "CSE 3201", "title": "Computer Networks", "credit": 3.0 },
+      { "code": "CSE 3203", "title": "Software Engineering", "credit": 3.0 },
+      { "code": "CSE 3205", "title": "Mobile Computing", "credit": 3.0 },
+      { "code": "CSE 4101", "title": "Artificial Intelligence", "credit": 3.0 },
+      { "code": "CSE 4103", "title": "Compiler Design", "credit": 3.0 },
+      { "code": "CSE 4201", "title": "Machine Learning", "credit": 3.0 }
+    ]
+  },
+  {
+    "code": "EEE",
+    "name": "Electrical and Electronic Engineering",
+    "courses": [
+      { "code": "EEE 1101", "title": "Basic Electrical Engineering", "credit": 3.0 },
+      { "code": "EEE 2101", "title": "Electronic Devices and Circuits", "credit": 3.0 },
+      { "code": "EEE 2201", "title": "Signals and Systems", "credit": 3.0 },
+      { "code": "EEE 3101", "title": "Power Systems", "credit": 3.0 }
+    ]
+  },
+  {
+    "code": "ECE",
+    "name": "Electronics and Communication Engineering",
+    "courses": [
+      { "code": "ECE 1101", "title": "Electrical Circuits", "credit": 3.0 },
+      { "code": "ECE 2101", "title": "Analog Electronics", "credit": 3.0 },
+      { "code": "ECE 3101", "title": "Digital Communication", "credit": 3.0 }
+    ]
+  },
+  {
+    "code": "ME",
+    "name": "Mechanical Engineering",
+    "courses": [
+      { "code": "ME 1101", "title": "Engineering Mechanics", "credit": 3.0 },
+      { "code": "ME 2101", "title": "Thermodynamics", "credit": 3.0 },
+      { "code": "ME 3101", "title": "Fluid Mechanics", "credit": 3.0 }
+    ]
+  },
+  {
+    "code": "CE",
+    "name": "Civil Engineering",
+    "courses": [
+      { "code": "CE 1101", "title": "Engineering Drawing", "credit": 1.5 },
+      { "code": "CE 2101", "title": "Mechanics of Solids", "credit": 3.0 },
+      { "code": "CE 3101", "title": "Structural Analysis", "credit": 3.0 }
+    ]
+  },
+  {
+    "code": "MATH",
+    "name": "Mathematics (Common)",
+    "courses": [
+      { "code": "MATH 1101", "title": "Differential and Integral Calculus", "credit": 3.0 },
+      { "code": "MATH 1201", "title": "Linear Algebra", "credit": 3.0 },
+      { "code": "MATH 2101", "title": "Probability and Statistics", "credit": 3.0 }
+    ]
+  }
+]
