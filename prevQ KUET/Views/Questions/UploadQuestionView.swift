@@ -121,12 +121,12 @@ struct UploadQuestionView: View {
             }
         }
         .onAppear(perform: setup)
-        .onChange(of: department) { _, _ in
+        .onChange(of: department) { _ in
             if selectedCourse == nil {
                 courseCode = coursesForDept.first?.code ?? ""
             }
         }
-        .onChange(of: photoItem) { _, newItem in
+        .onChange(of: photoItem) { newItem in
             Task { await loadPhoto(newItem) }
         }
         .alert("Uploaded!", isPresented: $showSuccess) {

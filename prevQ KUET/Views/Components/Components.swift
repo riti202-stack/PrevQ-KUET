@@ -105,3 +105,20 @@ struct StatView: View {
         .frame(maxWidth: .infinity)
     }
 }
+
+struct EmptyStateView: View {
+    let title: String
+    let systemImage: String
+    var message: String = ""
+
+    var body: some View {
+        VStack(spacing: 12) {
+            Image(systemName: systemImage).font(.system(size: 44)).foregroundColor(.secondary)
+            Text(title).font(.title3.bold())
+            if !message.isEmpty {
+                Text(message).font(.subheadline).foregroundColor(.secondary).multilineTextAlignment(.center)
+            }
+        }
+        .padding()
+    }
+}

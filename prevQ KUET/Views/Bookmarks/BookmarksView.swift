@@ -24,9 +24,7 @@ struct BookmarksView: View {
             .listStyle(.plain)
             .overlay {
                 if questionVM.bookmarkedQuestions.isEmpty {
-                    ContentUnavailableView("No Bookmarks",
-                                           systemImage: "bookmark",
-                                           description: Text("Bookmark questions to build your exam prep list."))
+                    EmptyStateView(title: "No Bookmarks", systemImage: "bookmark", message: "Bookmark questions to build your exam prep list.")
                 }
             }
             .navigationTitle("My Exam Prep")

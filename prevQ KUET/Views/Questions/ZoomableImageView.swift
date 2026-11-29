@@ -20,9 +20,9 @@ struct ZoomableImageView: View {
                 .offset(offset)
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .gesture(
-                    MagnifyGesture()
+                    MagnificationGesture()
                         .onChanged { value in
-                            scale = min(max(1, lastScale * value.magnification), 5)
+                            scale = min(max(1, lastScale * value), 5)
                         }
                         .onEnded { _ in
                             lastScale = scale

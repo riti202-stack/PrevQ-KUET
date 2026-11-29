@@ -47,11 +47,9 @@ struct QuestionListView: View {
             ProgressView("Loading questions...")
         } else if filteredQuestions.isEmpty {
             if searchText.isEmpty && selectedDept == "All" && selectedExam == "All" {
-                ContentUnavailableView("No Questions Yet",
-                                       systemImage: "doc.text",
-                                       description: Text("Be the first to upload a question paper!"))
+                EmptyStateView(title: "No Questions Yet", systemImage: "doc.text", message: "Be the first to upload a question paper!")
             } else {
-                ContentUnavailableView.search
+                EmptyStateView(title: "No Results", systemImage: "magnifyingglass", message: "Try a different search or filter.")
             }
         }
     }

@@ -13,7 +13,7 @@ struct QuestionDetailView: View {
     @State private var showDeleteConfirm = false
     @State private var showFullScreen = false
 
-    /// Always show the latest version from Firestore (e.g. after an edit).
+    
     private var current: Question {
         questionVM.questions.first { $0.id == question.id } ?? question
     }
@@ -58,7 +58,7 @@ struct QuestionDetailView: View {
         .navigationTitle(current.courseCode)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItem(placement: .navigationBarTrailing) {
                 Button {
                     Task { await questionVM.toggleBookmark(questionId: current.id ?? "") }
                 } label: {
@@ -66,10 +66,10 @@ struct QuestionDetailView: View {
                 }
             }
             if isOwner {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     Menu {
-                        Button("Edit", systemImage: "pencil") { showEdit = true }
-                        Button("Delete", systemImage: "trash", role: .destructive) { showDeleteConfirm = true }
+                        Button { showEdit = true } label: { Label("Edit", systemImage: "pencil") }
+                        Button(role: .destructive) { showDeleteConfirm = true } label: { Label("Delete", systemImage: "trash") }
                     } label: {
                         Image(systemName: "ellipsis.circle")
                     }
@@ -115,8 +115,7 @@ struct QuestionDetailView: View {
             ProgressView("Loading question paper...")
                 .frame(maxWidth: .infinity, minHeight: 250)
         } else {
-            ContentUnavailableView("Image Unavailable", systemImage: "photo")
-                .frame(minHeight: 250)
+            EmptyStateView(title: "Image Unavailable", systemImage: "photo")
         }
     }
 

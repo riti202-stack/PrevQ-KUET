@@ -6,8 +6,8 @@ enum AppError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .invalidImage: "The selected file is not a valid image."
-        case .imageTooLarge: "The image is too large. Please try another photo."
+        case .invalidImage: return "The selected file is not a valid image."
+        case .imageTooLarge: return "The image is too large. Please try another photo."
         }
     }
 }

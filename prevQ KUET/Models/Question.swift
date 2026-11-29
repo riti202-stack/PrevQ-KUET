@@ -1,5 +1,6 @@
 import Foundation
 import FirebaseFirestore
+import FirebaseFirestoreSwift
 
 struct Question: Identifiable, Codable {
     @DocumentID var id: String?
